@@ -28,6 +28,8 @@ If parts of the FP ‘match’ – then the assumption is that it is a repeat Au
 >The ‘balance’ of accuracy is something we have worked hard to get right – but our expectations is approx. 80% accuracy.
 > The good news is we have provided a very neat way of viewing results (showing the exact Frame thumbnail if required) and you can Edit these as required.
 >
+>![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_introskip_3.png)
+>
 >  
 >A summary report is also available to view those results which as not 100% for that season, allowing you to quickly identify possible ‘mis-identified’ items.
 >
