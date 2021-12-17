@@ -15,7 +15,9 @@ The good news is we have provided a very neat way of viewing results (showing th
 # Black Frame Detection
 
 This is used for two purposes. 
+
 a) Many shows do not use the same ‘End Credit’ music/theme and thus trying to use Chromaprint for ‘End Credits’ will result in zero matches.  
+
 b) The use of a Black (empty) Frame is commonly used as the end of the content and the start of Credits, so this can be an extremely accurate way of identifying when the credits start.  A combination of both (as we do) ensures that we have the best chance of correctly identifying the credits without accidently cutting off further content.
 
 
