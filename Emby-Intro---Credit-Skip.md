@@ -3,12 +3,14 @@
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_img_1.png)
 
 This Plugin gives you the ability to manually or automatically skip the ‘Intro’ sequences and ‘credit/end’ sequences on TV Episodes.
-### Technologies
+
+
+# Technologies
 The core technologies used to identify the timings are split into two areas :-
 
 
 
-# ChromaPrint
+## ChromaPrint
 
 This is part of the ffmpeg toolset (https://ffmpeg.org/ffmpeg-all.html#chromaprint-1) and is used to create an Audio Fingerprint (FP) of the first 15-20 minutes of the TV show and a second FP for the last 5 minutes of the TV show.  
 
@@ -31,7 +33,7 @@ If parts of the FP ‘match’ – then the assumption is that it is a repeat Au
 >
 >![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_introskip_2.png)
 
-# Black Frame Detection
+## Black Frame Detection
 
 This is used for two purposes. 
 
