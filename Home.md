@@ -10,7 +10,7 @@ The core technologies used to identify the timings are split into two areas :-
 
 # ChromaPrint
 
-This is part of the ffmpeg toolset and is used to create an Audio Fingerprint (FP) of the first 15-20 minutes of the TV show and a second FP for the last 5 minutes of the TV show.  This is then used to compare against other FP’s for that shows entire Season.  If parts of the FP ‘match’ – then the assumption is that it is a repeat Audio segment and thus flagged as an ‘Intro’ and/or ‘End Credits’  for each respective FP.
+This is part of the ffmpeg toolset (https://ffmpeg.org/ffmpeg-all.html#chromaprint-1) and is used to create an Audio Fingerprint (FP) of the first 15-20 minutes of the TV show and a second FP for the last 5 minutes of the TV show.  This is then used to compare against other FP’s for that shows entire Season.  If parts of the FP ‘match’ – then the assumption is that it is a repeat Audio segment and thus flagged as an ‘Intro’ and/or ‘End Credits’  for each respective FP.
 Requirements
 Each media file has to read, FP created and then added into a database before any sort of Detection can begin.  This process is very disk intensive and the initial process of creating all the fingerprints could take hours or even days, depending on how many TV shows and seasons you have obviously.  Once the FP task is complete, the Detection task may also take some time but this is more CPU intensive as it is doing many complex mathematical calculations to identify the matches.
 Limitations / Expectations
