@@ -17,10 +17,13 @@ This is then used to compare against other FP’s for that shows entire Season.
 If parts of the FP ‘match’ – then the assumption is that it is a repeat Audio segment and thus flagged as an ‘Intro’ and/or ‘End Credits’  for each respective FP.
 
 > ### Requirements
-> Each media file has to read, FP created and then added into a database before any sort of Detection can begin.  This process is very disk intensive and the initial process of creating all the fingerprints could take hours or even days, depending on how many TV shows and seasons you have obviously.  Once the FP task is complete, the Detection task may also take some time but this is more CPU intensive as it is doing many complex mathematical calculations to identify the matches.
+> Each media file has to be read, a FP created and then added into a database before any sort of Detection can begin.  
+> This process is very disk intensive and the initial process of creating all the fingerprints could take hours or even days, depending on how many TV shows and seasons you have obviously.  
+>Once the FP task is complete, the Detection task may also take some time but this is more CPU intensive as it is doing many complex mathematical calculations to identify the matches.
 > Limitations / Expectations
 > Detection accuracy is not 100%, this is because any sounds that are ‘close’ to the Intro may be picked up as Intro’s or if Intro’s ‘differ’ in even audio pitch or are shortened for example, then the algorithm will not identify them.  The ‘balance’ of accuracy is something we have worked hard to get right – but our expectations is approx. 80% accuracy.
-> The good news is we have provided a very neat way of viewing results (showing the exact Frame thumbnail if required) and you can Edit these as required.  A summary report is also available to view those results which as not 100% for that season, allowing you to quicky identify likely ‘mis-identified’ items.
+> The good news is we have provided a very neat way of viewing results (showing the exact Frame thumbnail if required) and you can Edit these as required.  
+>A summary report is also available to view those results which as not 100% for that season, allowing you to quicky identify likely ‘mis-identified’ items.
 
 # Black Frame Detection
 
