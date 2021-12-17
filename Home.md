@@ -3,7 +3,7 @@
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_img_1.png)
 
 This Plugin gives you the ability to manually or automatically skip the ‘Intro’ sequences and ‘credit/end’ sequences on TV Episodes.
-### # Technologies
+### Technologies
 The core technologies used to identify the timings are split into two areas :-
 
 
@@ -30,7 +30,7 @@ a) Many shows do not use the same ‘End Credit’ music/theme and thus trying t
 
 b) The use of a Black (empty) Frame is commonly used as the end of the content and the start of Credits, so this can be an extremely accurate way of identifying when the credits start.  A combination of both (as we do) ensures that we have the best chance of correctly identifying the credits without accidently cutting off further content.
 
-## # Requirements
+## Requirements
 Again this uses the ffmpeg toolset, however, this task is EXTREMLY CPU INTENSIVE and there is no known way to reduce the CPU usage (this is an ffmpeg limitation) so even though the process is at ‘low priority’ it WILL have an impact on your system as you will see the CPU hit 100% for long periods.  Disk I/O is also used as it has to read the last 5 mins of each file but this is minor vs the CPU usage.
 Limitations / Expectations
 Detection accuracy is again not 100% but it should be very good. As with the Intro’s we have provided a very neat way of viewing results (showing the exact Frame thumbnail if required) and you can Edit these as required.  
