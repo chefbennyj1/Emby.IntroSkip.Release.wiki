@@ -1,6 +1,6 @@
 # Summary
 
-![ui_image](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_img_1.png)
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_img_1.png)
 
 This Plugin gives you the ability to manually or automatically skip the ‘Intro’ sequences and ‘credit/end’ sequences on TV Episodes.
 Technologies
