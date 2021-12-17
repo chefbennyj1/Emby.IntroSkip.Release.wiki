@@ -3,7 +3,7 @@
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_img_1.png)
 
 This Plugin gives you the ability to manually or automatically skip the ‘Intro’ sequences and ‘credit/end’ sequences on TV Episodes.
-Technologies
+# Technologies
 The core technologies used to identify the timings are split into two areas :-
 
 
