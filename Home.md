@@ -24,6 +24,7 @@ If parts of the FP ‘match’ – then the assumption is that it is a repeat Au
 > Detection accuracy is not 100%, this is because any sounds that are ‘close’ to the Intro may be picked up as Intro’s or if Intro’s ‘differ’ in even audio pitch or are shortened for example, then the algorithm will not identify them.  The ‘balance’ of accuracy is something we have worked hard to get right – but our expectations is approx. 80% accuracy.
 > The good news is we have provided a very neat way of viewing results (showing the exact Frame thumbnail if required) and you can Edit these as required.  
 >A summary report is also available to view those results which as not 100% for that season, allowing you to quicky identify likely ‘mis-identified’ items.
+>
 >![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_introskip_2.png)
 
 # Black Frame Detection
