@@ -8,7 +8,7 @@ The core technologies used to identify the timings are split into two areas :-
 
 
 
-# ChromaPrint
+# 1. ChromaPrint
 
 This is part of the ffmpeg toolset (https://ffmpeg.org/ffmpeg-all.html#chromaprint-1) and is used to create an Audio Fingerprint (FP) of the first 15-20 minutes of the TV show and a second FP for the last 5 minutes of the TV show.  
 
@@ -22,7 +22,7 @@ Limitations / Expectations
 Detection accuracy is not 100%, this is because any sounds that are ‘close’ to the Intro may be picked up as Intro’s or if Intro’s ‘differ’ in even audio pitch or are shortened for example, then the algorithm will not identify them.  The ‘balance’ of accuracy is something we have worked hard to get right – but our expectations is approx. 80% accuracy.
 The good news is we have provided a very neat way of viewing results (showing the exact Frame thumbnail if required) and you can Edit these as required.  A summary report is also available to view those results which as not 100% for that season, allowing you to quicky identify likely ‘mis-identified’ items.
 
-# Black Frame Detection
+# 2. Black Frame Detection
 
 This is used for two purposes. 
 
