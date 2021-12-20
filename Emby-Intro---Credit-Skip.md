@@ -68,7 +68,8 @@ Note: Due to the intensity of of each of the scanning tasks, lower powered machi
 By default this is turned off. Extremely low powered machines may turn this option On. 
 
 ### Off: 
->The sequence detection will calculate and compare sampling weights in the data, creating best possible outcomes for the chromaprint comparisons. Also, >Black frame detection will be used to find the absolute start time for end credits.
+>The sequence detection will be calculated and compared using sampling weights, creating best possible outcomes for the chromaprint comparisons. 
+>Also, black frame detection will be used to find the absolute start time for end credits.
 
 ### On: 
 >Sequence detection will take the very first valid comparison. Black frame detection is not used. Sequence detection results drop dramatically.
