@@ -48,7 +48,37 @@ b) The use of a Black (empty) Frame is commonly used as the end of the content a
 > Limitations / Expectations
 > Detection accuracy is again not 100% but it should be very good. As with the Intro’s we have provided a very neat way of viewing results (showing the exact Frame thumbnail if required) and you can Edit these as required.  
 
-# Advanced Settings
+# First Time Setup & Use
+
+<This section describes the first time tasks needed to get the database created>
+
+## Scheduled Tasks
+
+Once the Plugin has been installed, a new section will be created in 'Emby/Dashboard/Advanced/Scheduled Tasks' - this comprises of 4 main tasks -
+
+> 1. Episode Audio Fingerprinting
+This is the task to create the Chromaprint from the episode Audio and save it into the Introskip database.  This is the first of two key tasks that are needed for Introskip to function.  This can be run on a schedule or run on demand - see **** <Episode Audio Fingerprinting> < Link Req****
+
+> 2. Episode Title Sequence Detection *** < we probably want to rename this - as this does both Intro and End TITLE sequences? **
+This is a task that follows the Epsidoe Audio Fingerprinting.  You can automatically run it by selecting 'Run detection tasks when fingerprinting is complete' in the Advanced section *** LINK Req here ***  This is the second of the two key tasks, and is used to create the actual 'timings' from the Audio Fingerprints created in the first task.   This can be run on a schedule or run on demand - see **** <Episode Audio Fingerprinting> < Link Req**** but is usually run following Task 1 above.
+
+ 
+
+
+
+
+
+# Settings
+
+There are 5 configuration tabs within the Introskip Plugin -
+
+## Intros
+
+This tab is where you can review and edit if necessary the results from the main Fingerprint & Detect tasks 
+
+## Chapters
+
+## Advanced
 
 * Open the plugin configuration page
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_img_3.png)
@@ -74,4 +104,5 @@ By default this is turned off. Extremely low powered machines may turn this opti
 ### On: 
 >Sequence detection will take the very first valid comparison. Black frame detection is not used. Sequence detection results drop dramatically.
 
+## Statistics
 
