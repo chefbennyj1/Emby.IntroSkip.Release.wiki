@@ -56,13 +56,13 @@ b) The use of a Black (empty) Frame is commonly used as the end of the content a
 
 Once the Plugin has been installed, a new section will be created in 'Emby/Dashboard/Advanced/Scheduled Tasks' - this comprises of 4 main tasks -
 
-> 1. Episode Audio Fingerprinting
+> ### Episode Audio Fingerprinting
 This is the task to create the Chromaprint from the episode Audio and save it into the Introskip database.  This is the first of two key tasks that are needed for Introskip to function.  This can be run on a schedule or run on demand - see **** <Episode Audio Fingerprinting> < Link Req****
 
-> 2. Episode Title Sequence Detection *** < we probably want to rename this - as this does both Intro and End TITLE sequences? **
+> ### Episode Title Sequence Detection *** < we probably want to rename this - as this does both Intro and End TITLE sequences? **
 This is a task that follows the Epsidoe Audio Fingerprinting.  You can automatically run it by selecting 'Run detection tasks when fingerprinting is complete' in the Advanced section *** LINK Req here ***  This is the second of the two key tasks, and is used to create the actual 'timings' from the Audio Fingerprints created in the first task.   This can be run on a schedule or run on demand - see **** <Episode Audio Fingerprinting> < Link Req**** but is usually run following Task 1 above.
 
- 
+
 
 
 
