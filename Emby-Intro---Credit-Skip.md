@@ -48,11 +48,10 @@ Once the Plugin has been installed, the Introskip Plugin [Settings](https://gith
 This comprises of 4 main tasks -
 
 > ## 1. Episode Audio Fingerprinting
-This is the task to create the Chromaprint from the episode Audio and save it into the Introskip database.  This is the first of two key tasks that are needed for Introskip to function.  This can be run on a schedule or run on demand - see **** <Episode Audio Fingerprinting> < Link Req****
+This is the task to create the Chromaprint from the episode Audio and save it into the Introskip database.  This is the first of two key tasks that are needed for Introskip to function.  This can be run on a schedule or run on demand - see [Fingerprinting / Chromaprint](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#fingerprinting--chromaprint)
 
 > ## 2. Episode Sequence Detection
- *** < we probably want to rename this - I removed the word Title - as this does both Intro and End TITLE sequences? **
-This is a task that follows the Epsidoe Audio Fingerprinting.  You can automatically run it by selecting 'Run detection tasks when fingerprinting is complete' in the Advanced section *** LINK Req here ***  This is the second of the two key tasks, and is used to create the actual 'timings' from the Audio Fingerprints created in the first task.   This can be run on a schedule or run on demand - see **** <Episode Audio Fingerprinting> < Link Req**** but is usually run following Task 1 above.
+This is a task that follows the Episode Audio Fingerprinting.  You can automatically run it by selecting 'Run detection tasks when fingerprinting is complete' in the Advanced section [Detection after FP](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#automatic-detection-after-fp)  This is the second of the two key tasks, and is used to create the actual 'timings' from the Audio Fingerprints created in the first task.   This can be run on a schedule or run on demand - see but is usually run following Task 1 above.  See [Intro using Chromaprint](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#intro-detection-using-chromaprint) & [End Credit using Chromaprint](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#credit-detection-using-chromaprint) | [End Credit using Black Frame Detection](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#credit-detection-using-black-frame-detection)
 
 > ## 3. IntroSkip Chapter Insertion - _Optional_
 
