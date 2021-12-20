@@ -67,7 +67,7 @@ Note: Due to the intensity of of each of the scanning tasks, lower powered machi
 ## Fast Detection
 By default this is turned off. Extremely low powered machines may turn this option On. 
 
-### Off: 
+### Off (recommended): 
 >The sequence detection will be calculated and compared using sampling weights, creating best possible outcomes for the chromaprint comparisons. 
 >Also, black frame detection will be used to find the absolute start time for end credits.
 
