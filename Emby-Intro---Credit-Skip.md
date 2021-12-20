@@ -41,7 +41,7 @@ b) The use of a Black (empty) Frame is commonly used as the end of the content a
 
 # First Time Setup & Use
 
-Once the Plugin has been installed, the Introskip Plugin [Settings](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#settings) will be available in _'Emby\Dashboard\Advanced\Plugins'_ and new Scheduled Tasks will be created in _'Emby/Dashboard/Advanced/Scheduled Tasks'_
+Once the Plugin has been installed, the Introskip Plugin [Settings](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#settings) will be available in _'Emby\Dashboard\Advanced\Plugins'_ and new [Scheduled Tasks](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#scheduled-tasks---intro-skip) will be created in _'Emby/Dashboard/Advanced/Scheduled Tasks'_
 
 # Scheduled Tasks - **Intro Skip**
 
@@ -99,6 +99,46 @@ This tab is where you can review and edit if necessary the results from the main
 # Logging / Logs
 
 Logging details go here - Ie when to use debug, how sections have their own titles and what they mean etc ...
+
+# Details of functions
+
+## Fingerprinting / Chromaprint
+
+## Intro Detection using Chromaprint
+
+## Credit Detection using Chromaprint
+
+## Credit Detection using Black Frame Detection
+
+## Chapters
+
+### Chapter Report and how to correct Chapters 
+
+## Advanced
+
+### Recommended and maximum settings
+
+### Fast Detection
+
+### New Episodes
+
+### Automatic Detection after FP
+
+### Exclude TV Shows
+
+## Auto Skip
+
+### Auto Skip Title Sequence
+
+### Auto Skip End Credit Sequence
+
+### Do not Auto Skip Episode 1 in each Season
+
+### Auto Skip Messaging
+
+## Auto Skip Language & duration
+
+## Auto Skip Permissions / Users
 
 ******************
 
