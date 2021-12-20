@@ -41,11 +41,11 @@ b) The use of a Black (empty) Frame is commonly used as the end of the content a
 
 # First Time Setup & Use
 
-<This section describes the first time tasks needed to get the database created>
+Once the Plugin has been installed, the Introskip Plugin Settings will be available in _'Emby\Dashboard\Advanced\Plugins'_ and new scheduled tasks will be created in _'Emby/Dashboard/Advanced/Scheduled Tasks'_
 
-## Scheduled Tasks
+## Scheduled Tasks - **Intro Skip**
 
-Once the Plugin has been installed, a new section will be created in 'Emby/Dashboard/Advanced/Scheduled Tasks' - this comprises of 4 main tasks -
+This comprises of 4 main tasks -
 
 > ### 1. Episode Audio Fingerprinting
 This is the task to create the Chromaprint from the episode Audio and save it into the Introskip database.  This is the first of two key tasks that are needed for Introskip to function.  This can be run on a schedule or run on demand - see **** <Episode Audio Fingerprinting> < Link Req****
