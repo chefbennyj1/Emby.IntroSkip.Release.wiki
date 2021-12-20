@@ -136,9 +136,9 @@ Logging details go here - Ie when to use debug, how sections have their own titl
 
 ### Auto Skip Messaging
 
-## Auto Skip Language & duration
+### Auto Skip Language & duration
 
-## Auto Skip Permissions / Users
+### Auto Skip Permissions / Users
 
 ******************
 
