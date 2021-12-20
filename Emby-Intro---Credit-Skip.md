@@ -41,7 +41,7 @@ b) The use of a Black (empty) Frame is commonly used as the end of the content a
 
 # First Time Setup & Use
 
-Once the Plugin has been installed, the Introskip Plugin Settings will be available in _'Emby\Dashboard\Advanced\Plugins'_ and new scheduled tasks will be created in _'Emby/Dashboard/Advanced/Scheduled Tasks'_
+Once the Plugin has been installed, the Introskip Plugin [Settings](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#settings) will be available in _'Emby\Dashboard\Advanced\Plugins'_ and new Scheduled Tasks will be created in _'Emby/Dashboard/Advanced/Scheduled Tasks'_
 
 ## Scheduled Tasks - **Intro Skip**
 
