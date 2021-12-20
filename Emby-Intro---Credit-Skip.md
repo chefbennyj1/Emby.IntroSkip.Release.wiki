@@ -89,7 +89,7 @@ This tab is where you can review and edit if necessary the results from the main
 
 ## Advanced
 
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_advanced.png)
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_advanced.PNG)
 
 *** Advanced Details here ...
 
