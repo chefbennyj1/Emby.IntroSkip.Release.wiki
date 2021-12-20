@@ -56,9 +56,6 @@ b) The use of a Black (empty) Frame is commonly used as the end of the content a
 * Select the "Advanced" settings tab
 * ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_img_4.png)
 
-
-* ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_img_5.png)
-
 Note: Due to the intensity of of each of the scanning tasks, lower powered machines (such as NAS) should keep default values.
 
 ## Maximum series to Chromaprint at once
