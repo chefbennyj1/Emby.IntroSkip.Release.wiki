@@ -77,13 +77,13 @@ There are 5 configuration tabs within the Introskip Plugin -
 
 ## Intros
 
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_intros.png)
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_intros.PNG)
 
 This tab is where you can review and edit if necessary the results from the main Fingerprint & Detect tasks 
 
 ## Chapters
 
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_chapters.png)
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_chapters.PNG)
 
 *** Chapter details here ...
 
@@ -119,13 +119,13 @@ By default this is turned off. Extremely low powered machines may turn this opti
 
 ## Auto Skip
 
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_autoskip.png)
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_autoskip.PNG)
 
 **** Auto Skip details go here ..
 
 ## Statistics
 
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_stats.png)
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_stats.PNG)
 
 *** Stats details go here ..
 
