@@ -56,17 +56,20 @@ b) The use of a Black (empty) Frame is commonly used as the end of the content a
 
 Once the Plugin has been installed, a new section will be created in 'Emby/Dashboard/Advanced/Scheduled Tasks' - this comprises of 4 main tasks -
 
-> ### Episode Audio Fingerprinting
+> ### 1. Episode Audio Fingerprinting
 This is the task to create the Chromaprint from the episode Audio and save it into the Introskip database.  This is the first of two key tasks that are needed for Introskip to function.  This can be run on a schedule or run on demand - see **** <Episode Audio Fingerprinting> < Link Req****
 
-> ### Episode Title Sequence Detection *** < we probably want to rename this - as this does both Intro and End TITLE sequences? **
+> ### 2. Episode Sequence Detection
+ *** < we probably want to rename this - I removed the word Title - as this does both Intro and End TITLE sequences? **
 This is a task that follows the Epsidoe Audio Fingerprinting.  You can automatically run it by selecting 'Run detection tasks when fingerprinting is complete' in the Advanced section *** LINK Req here ***  This is the second of the two key tasks, and is used to create the actual 'timings' from the Audio Fingerprints created in the first task.   This can be run on a schedule or run on demand - see **** <Episode Audio Fingerprinting> < Link Req**** but is usually run following Task 1 above.
 
+> ### 3. IntroSkip Chapter Insertion - _Optional_
 
+This is an optional task that can be enabled in 'Advanced Settings'.  Emby uses 'Chapter Points' in normal use that allow you to skip to a Chapter during or prior to playback.  If Intro and/or End Credit details are found in episodes, then new chapters are created and timings recalculated to accommodate these chapters.   See 'Chapters' *** LINK Required
 
+> ### 4. Introskip Statistics - _Optional_
 
-
-
+This is an optional task that can be enabled in 'Advanced Settings'.  Depending on the size of your TV collection, you could have hundreds or thousands of episodes that need to be analysed.  Reviewing all of these shows/seasons and episodes may be a huge task - so this Statistics task is used to create a report that alerts you to shows/seasons where the success rate is not 0% (for nothing identified) or 100% (everything identified).  See 'Statistics' *** LINK Required 
 
 # Settings
 
@@ -105,4 +108,7 @@ By default this is turned off. Extremely low powered machines may turn this opti
 >Sequence detection will take the very first valid comparison. Black frame detection is not used. Sequence detection results drop dramatically.
 
 ## Statistics
+
+# Logging / Logs
+
 
