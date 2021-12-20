@@ -62,7 +62,7 @@ This is an optional task that can be enabled in 'Advanced Settings'.  Emby uses 
 
 This is an optional task that can be enabled in 'Advanced Settings'.  Depending on the size of your TV collection, you could have hundreds or thousands of episodes that need to be analysed.  Reviewing all of these shows/seasons and episodes may be a huge task - so this Statistics task is used to create a report that alerts you to shows/seasons where the success rate is not 0% (for nothing identified) or 100% (everything identified).  See 'Statistics' *** LINK Required 
 
-# Settings
+# Settings Overview
 
 There are 5 configuration tabs within the Introskip Plugin -
 
@@ -70,7 +70,7 @@ There are 5 configuration tabs within the Introskip Plugin -
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_intros.PNG)
 
-This tab is where you can review and edit if necessary the results from the main Fingerprint & Detect tasks 
+This tab is where you can review and edit if necessary the results from the main Fingerprint & Detect tasks.
 
 ## Chapters
 
