@@ -2,7 +2,7 @@
 
 This Plugin gives you the ability to manually or automatically skip the ‘Intro’ sequences and ‘credit/end’ sequences on TV Episodes.
 
-# Technologies
+# Requirements
 The core technologies used to identify the timings are split into two areas :-
 
 ## ChromaPrint
@@ -75,7 +75,17 @@ There are 5 configuration tabs within the Introskip Plugin -
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_intros.PNG)
 
-This tab is where you can review and edit if necessary the results from the main Fingerprint & Detect tasks.
+This tab is where you can review and edit if necessary the **results** from the main Fingerprint & Detect tasks.  Until you have run the Fingerprinting and Detection tasks - all shows will display having 'No Intro' and No End Credit'
+
+The images you see are the actual frame grabs from that EXACT location in the source file - therefore, they may take a few seconds to display.  If you are running on slow or remote storage, then you may cache the images by using the 'Cache Table Images' slider - and the next time, then will load faster.
+
+Any timing can be modified by over typing it and then selecting the SAVE button - the image will automatically update itself based on the new timing.  You may edit multiple items and then select the SAVE ALL button - all images will be updated.
+
+An intro or end credit can be removed(or manually added) by changing the _Has Intro_ or _Has Credit_ dropdown value.  Setting to FALSE will reset the timings.
+
+You can RESET the entire SEASON if required by using the 'Reset Season' button - use with caution but timings will be regenerated on the next scheduled FP and Detect tasks (or manually run).
+
+<show example page>
 
 ## Chapters
 
