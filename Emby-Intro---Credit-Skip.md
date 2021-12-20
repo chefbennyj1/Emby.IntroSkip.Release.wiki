@@ -77,11 +77,21 @@ There are 5 configuration tabs within the Introskip Plugin -
 
 ## Intros
 
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_intros.png)
+
 This tab is where you can review and edit if necessary the results from the main Fingerprint & Detect tasks 
 
 ## Chapters
 
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_chapters.png)
+
+*** Chapter details here ...
+
 ## Advanced
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_advanced.png)
+
+*** Advanced Details here ...
 
 * Open the plugin configuration page
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_img_3.png)
@@ -107,8 +117,18 @@ By default this is turned off. Extremely low powered machines may turn this opti
 ### On: 
 >Sequence detection will take the very first valid comparison. Black frame detection is not used. Sequence detection results drop dramatically.
 
+## Auto Skip
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_autoskip.png)
+
+**** Auto Skip details go here ..
+
 ## Statistics
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_stats.png)
+
+*** Stats details go here ..
 
 # Logging / Logs
 
-
+Logging details go here - Ie when to use debug, how sections have their own titles and what they mean etc ...
