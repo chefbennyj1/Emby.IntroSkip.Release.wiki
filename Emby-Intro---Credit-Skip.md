@@ -1,14 +1,9 @@
 # Summary
 
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_img_1.png)
-
 This Plugin gives you the ability to manually or automatically skip the ‘Intro’ sequences and ‘credit/end’ sequences on TV Episodes.
-
 
 # Technologies
 The core technologies used to identify the timings are split into two areas :-
-
-
 
 ## ChromaPrint
 
@@ -27,13 +22,9 @@ If parts of the FP ‘match’ – then the assumption is that it is a repeat Au
 >
 >The ‘balance’ of accuracy is something we have worked hard to get right – but our expectations is approx. 80% accuracy.
 > The good news is we have provided a very neat way of viewing results (showing the exact Frame thumbnail if required) and you can Edit these as required.
->
->![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_introskip_3.png)
->
 >  
 >A summary report is also available to view those results which as not 100% for that season, allowing you to quickly identify possible ‘mis-identified’ items.
 >
->![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_introskip_2.png)
 
 ## Black Frame Detection
 
@@ -93,6 +84,26 @@ This tab is where you can review and edit if necessary the results from the main
 
 *** Advanced Details here ...
 
+## Auto Skip
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_autoskip.PNG)
+
+**** Auto Skip details go here ..
+
+## Statistics
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_stats.PNG)
+
+*** Stats details go here ..
+
+# Logging / Logs
+
+Logging details go here - Ie when to use debug, how sections have their own titles and what they mean etc ...
+
+******************
+
+Chef Edits here (temp)...
+
 * Open the plugin configuration page
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_img_3.png)
 
@@ -116,19 +127,3 @@ By default this is turned off. Extremely low powered machines may turn this opti
 
 ### On: 
 >Sequence detection will take the very first valid comparison. Black frame detection is not used. Sequence detection results drop dramatically.
-
-## Auto Skip
-
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_autoskip.PNG)
-
-**** Auto Skip details go here ..
-
-## Statistics
-
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_stats.PNG)
-
-*** Stats details go here ..
-
-# Logging / Logs
-
-Logging details go here - Ie when to use debug, how sections have their own titles and what they mean etc ...
