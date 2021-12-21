@@ -99,11 +99,29 @@ You can RESET the entire SEASON if required by using the 'Reset Season' button -
 
 Depending on the client being used and the Emby released being used - chapters can be used to skip to various parts of the Episode - these may be hard set chapter points from the original source media, or they may be auto generated chapters every 5 minutes.
 
-Introskip adds to these chapter points if an Intro and/or End Credit Sequence exist - and names them accordingly.
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_chapters_sliders.PNG)
+
+> Show Chapter Markers
+
+When turned on - Introskip adds to these chapter points if an Intro and/or End Credit Sequence exist - and names them accordingly.
+
+> Enable Auto Image Extraction
+
+New thumbnail images need to be created for the Chapter points - so by turning this on, it will force these to be created immediately after the new Chapter points have been inserted, otherwise they will be created when the normal Emby Auto Image Extraction task runs. 
+
+> Examples
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_chapters_title.PNG) ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_chapters_credits.PNG)
 
 If you have [Auto Skip](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#auto-skip) turned on then these chapters will be auto skipped anyway, but if you do not, then you can simply skip that Intro/End Credit by just using the 'Next Chapter' button. 
+
+> Unprocessed Chapters
+
+This section will list any episodes where Chapters were unable to be inserted.  This is usually caused by poor chapter points in the original files - such as a single chapter point.
+
+A list of all the 'bad' episodes is also written to an external file - {EMBY-SERVER PATH}\programdata\plugins\configurations\IntroSkipInfo
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_chapters_bad.PNG)
 
 ## Advanced
 
