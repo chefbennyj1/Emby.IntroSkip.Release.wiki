@@ -115,7 +115,7 @@ Auto Skip can be configured to instruct any emby client to 'skip' the detected I
 
 There are 4 configuration options -
 
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_sliders.PNG)
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_sliders.png)
 
 > Auto Skip Title Sequences
 
