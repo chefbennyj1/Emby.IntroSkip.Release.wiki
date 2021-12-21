@@ -97,7 +97,7 @@ You can RESET the entire SEASON if required by using the 'Reset Season' button -
 
 ## Chapters
 
-If using the latest Emby Beta release - chapters can be used to skip to various parts of the Episode - these may be hard set chapter points from the original source media, or they may be auto generated chapters every 5 minutes if no hard set chapter points exist.
+Depending on the client being used and the Emby released being used - chapters can be used to skip to various parts of the Episode - these may be hard set chapter points from the original source media, or they may be auto generated chapters every 5 minutes.
 
 Introskip adds to these chapter points if an Intro and/or End Credit Sequence exist - and names them accordingly.
 
