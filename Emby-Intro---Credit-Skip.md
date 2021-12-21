@@ -103,7 +103,7 @@ Introskip adds to these chapter points if an Intro and/or End Credit Sequence ex
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_chapters_title.PNG) ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_chapters_credits.PNG)
 
-If you have 'Auto Skip' turned on then these chapters will be auto skipped anyway, but if you do not, then you can simply skip that Intro/End Credit by just using the 'Next Chapter' button. 
+If you have [Auto Skip](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#auto-skip) turned on then these chapters will be auto skipped anyway, but if you do not, then you can simply skip that Intro/End Credit by just using the 'Next Chapter' button. 
 
 ## Advanced
 
