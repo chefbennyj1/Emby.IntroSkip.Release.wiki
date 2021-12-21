@@ -97,9 +97,13 @@ You can RESET the entire SEASON if required by using the 'Reset Season' button -
 
 ## Chapters
 
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_chapters.PNG)
+If using the latest Emby Beta release - chapters can be used to skip to various parts of the Episode - these may be hard set chapter points from the original source media, or they may be auto generated chapters every 5 minutes if no hard set chapter points exist.
 
-*** Chapter details here ...
+Introskip adds to these chapter points if an Intro and/or End Credit Sequence exist - and names them accordingly.
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_chapters_title.PNG) ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_chapters_credits.PNG)
+
+If you have 'Auto Skip' turned on then these chapters will be auto skipped anyway, but if you do not, then you can simply skip that Intro/End Credit by just using the 'Next Chapter' button. 
 
 ## Advanced
 
