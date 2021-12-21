@@ -9,6 +9,10 @@ The core technologies used to identify the timings are split into two areas :-
 
 This is part of the ffmpeg toolset (https://ffmpeg.org/ffmpeg-all.html#chromaprint-1) and is used to create an Audio Fingerprint (FP) of the first 15-20 minutes of the TV show and a second FP for the last 5 minutes of the TV show.  
 
+It is important that the version of ffmpeg you are using (as bundled with Emby) supports Chromaprint - it if does not, then you will see the following banner.
+
+
+
 This is then used to compare against other FP’s for that shows entire Season.  
 
 If parts of the FP ‘match’ – then the assumption is that it is a repeat Audio segment and thus flagged as an ‘Intro’ and/or ‘End Credits’  for each respective FP.
