@@ -119,8 +119,6 @@ If you have [Auto Skip](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wi
 
 This section will list any episodes where Chapters were unable to be inserted.  This is usually caused by poor chapter points in the original files - such as a single chapter point.
 
-A list of all the 'bad' episodes is also written to an external file - {EMBY-SERVER PATH}\programdata\plugins\configurations\IntroSkipInfo
-
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_chapters_bad.PNG)
 
 ## Advanced
