@@ -113,7 +113,25 @@ You can RESET the entire SEASON if required by using the 'Reset Season' button -
 
 Auto Skip can be configured to instruct any emby client to 'skip' the detected Intro and/or End Credits.
 
-To avoid possible confusion, a message can also be configured to display what has just happened -
+There are 4 configuration options -
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_sliders.PNG)
+
+> Auto Skip Title Sequences
+
+This will automatically skip detected Intro's for each Episode.  Skip timings are indicated on the 'Intro's' Tab. <LINK>
+
+> Auto Skip Credit Sequence
+
+This will automatically skip detected End Credits for each Episode.  Skip timings are indicated on the 'Intro's' Tab. <LINK>
+
+> First Episode
+
+Select this option is you wish to NOT skip the first episode in a new Season.  This also serves to inform you that you are now watching a new Season.
+
+> Message
+
+To avoid possible confusion, when turned on, a message will be displayed to advise the user (see below) what has just happened -
 
 Browsers will show a discreet message in the bottom left hand corner -
 
@@ -122,6 +140,26 @@ Browsers will show a discreet message in the bottom left hand corner -
 AndroidTV (Shield/FireTV etc) will shows a more positive message in the centre of the screen -
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_android_intro.PNG)
+
+The message duration can be changed if required -
+
+> Message Language
+
+This is the language the Auto Skip messages are displayed in.  It is a global setting.
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_language.PNG)
+
+> Message Duration
+
+This is the length of time the message stays on the screen.
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_msg_duration.PNG)
+
+> Users
+
+The Auto Skip features can be turned on and off for each User if required.  Add using the + and remove using the Bin Icon.
+
+![](![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_users.PNG))
 
 ## Statistics
 
