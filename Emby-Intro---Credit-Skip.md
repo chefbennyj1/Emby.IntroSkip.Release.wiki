@@ -139,7 +139,7 @@ Browsers will show a discreet message in the bottom left hand corner -
 
 AndroidTV (Shield/FireTV etc) will shows a more positive message in the centre of the screen -
 
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_android_intro.PNG)
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_android_intro.png)
 
 The message duration can be changed if required -
 
@@ -147,19 +147,19 @@ The message duration can be changed if required -
 
 This is the language the Auto Skip messages are displayed in.  It is a global setting.
 
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_language.PNG)
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_language.png)
 
 > Message Duration
 
 This is the length of time the message stays on the screen.
 
-![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_msg_duration.PNG)
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_msg_duration.png)
 
 > Users
 
 The Auto Skip features can be turned on and off for each User if required.  Add using the + and remove using the Bin Icon.
 
-![](![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_users.PNG))
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_users.png)
 
 ## Statistics
 
