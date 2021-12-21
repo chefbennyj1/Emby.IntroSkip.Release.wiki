@@ -67,7 +67,7 @@ This is an optional task that can be enabled in 'Advanced Settings'.  Emby uses 
 This is an optional task that can be enabled in 'Advanced Settings'.  Depending on the size of your TV collection, you could have hundreds or thousands of episodes that need to be analysed.  Reviewing all of these shows/seasons and episodes may be a huge task - so this Statistics task is used to create a report that alerts you to shows/seasons where the success rate is not 0% (for nothing identified) or 100% (everything identified).
 [Statistics](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#statistics)
 
-# Settings Overview
+# Settings **Overview**
 
 There are 5 configuration tabs within the Introskip Plugin -
 
@@ -111,9 +111,17 @@ You can RESET the entire SEASON if required by using the 'Reset Season' button -
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_autoskip.PNG)
 
-Auto Skip can be configured to instruct any emby client to 'skip' the detected Intro and/or End Credits.  To avoid possible confusion, a message can also be configured to display what has just happened.
+Auto Skip can be configured to instruct any emby client to 'skip' the detected Intro and/or End Credits.
 
- 
+To avoid possible confusion, a message can also be configured to display what has just happened -
+
+Browsers will show a discreet message in the bottom left hand corner -
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_intro.PNG) ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_credits.PNG)
+
+AndroidTV (Shield/FireTV etc) will shows a more positive message in the centre of the screen -
+
+![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_android_intro.PNG)
 
 ## Statistics
 
