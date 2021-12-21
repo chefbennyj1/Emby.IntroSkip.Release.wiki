@@ -111,7 +111,9 @@ You can RESET the entire SEASON if required by using the 'Reset Season' button -
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_autoskip.PNG)
 
-**** Auto Skip details go here ..
+Auto Skip can be configured to instruct any emby client to 'skip' the detected Intro and/or End Credits.  To avoid possible confusion, a message can also be configured to display what has just happened.
+
+ 
 
 ## Statistics
 
