@@ -195,6 +195,12 @@ The Auto Skip features can be turned on and off for each User if required.  Add 
 
 Logging details go here - Ie when to use debug, how sections have their own titles and what they mean etc ...
 
+# Frequently Asked Questions (FAQ)
+
+FAQ Q&A's here..
+
+## **My version of FFMPEG is listed as being not compatible ?**  As of 21/12/20021, the current Windows Emby Release does not include the required Chromaprint libraries.  You can copy the ffmpeg binaries from the Emby BETA version to solve this - you'll need to copy ffmpeg.exe, ffdetect.exe and ffprobe.exe located in the Emby system folder.  We suggest you make a copy of the existing binaries first - simply rename them to .old files.
+
 # Details of functions
 
 ## Fingerprinting / Chromaprint
