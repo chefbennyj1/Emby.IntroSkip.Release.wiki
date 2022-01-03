@@ -9,7 +9,7 @@ The core technologies used to identify the timings are split into two areas :-
 
 This is part of the ffmpeg toolset (https://ffmpeg.org/ffmpeg-all.html#chromaprint-1) and is used to create an Audio Fingerprint (FP) from **part** of the source file according to the following rules -
 
-* Default is _15_ minutes
+* Default is **15** minutes
 * Episodes over 40 minutes will have an encoding time of **20**  minutes 
 * Short episodes (up to 15 minutes) will have a encoding duration of **8** minutes
 
