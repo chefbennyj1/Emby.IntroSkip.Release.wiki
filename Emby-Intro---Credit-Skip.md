@@ -9,9 +9,9 @@ The core technologies used to identify the timings are split into two areas :-
 
 This is part of the ffmpeg toolset (https://ffmpeg.org/ffmpeg-all.html#chromaprint-1) and is used to create an Audio Fingerprint (FP) from **part** of the source file according to the following rules -
 
-* Default is first **15** minutes
-* Episodes over 40 minutes will have an encoding time of first **20** minutes 
-* Short episodes (up to 15 minutes) will have a encoding duration of first **8** minutes
+* Episodes up to 15 minutes will have an FP duration of the first **8** minutes
+* Episodes more than 15 minutes but less than 40 minutes will have an FP duration of the first **15** minutes
+* Episodes over 40 minutes will have an FP duration of first **20** minutes 
 
 It is important that the version of ffmpeg you are using (as bundled with Emby) supports Chromaprint - it if does not, then you will see the following banner. See [Updating FFMPEG](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#my-version-of-ffmpeg-is-listed-as-being-not-compatible-) in the FAQ for solutions.
 
