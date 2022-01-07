@@ -7,3 +7,4 @@
 4. [Logging](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/4.-Logging)
 5. [Details of Functions](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/5.-Details-of-Functions)
 9. [FAQ](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/9.-FAQ)
+7. [Version & Release Notes](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/7.-Version-&-Release-Notes)
