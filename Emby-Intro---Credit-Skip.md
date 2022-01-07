@@ -33,7 +33,7 @@ If parts of the FP ‘match’ – then the assumption is that it is a repeat Au
 
 > ### Known Limitations
 
-Due to this process needing exclusive lock on the database, when this task is running, it is unfortunately the Auto-Skip functionality is temporarily disabled.
+> Due to this process needing exclusive lock on the database, when this task is running, it is unfortunately the [Auto-Skip](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#auto-skip) functionality is temporarily disabled.
 
 ## Black Frame Detection
 
