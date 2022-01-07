@@ -1,1 +1,3 @@
-Welcome to the Emby.IntroSkip.Release wiki!
+1. Introduction
+2. First Time Setup & Use
+
