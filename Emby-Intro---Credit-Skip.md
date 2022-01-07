@@ -190,7 +190,7 @@ The Auto Skip features can be turned on and off for each User if required.  Add 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_autoskip_users.png)
 
 > ### Known Limitations
-> When the FingerPrinting or Detect tasks are operational, the Auto-Skip functionality is temporarily disabled until they have completed.
+> When the [Fingerprint/Detect tasks](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#chromaprint) are operational, the Auto-Skip functionality is temporarily disabled until they have completed.
 
 ## Statistics
 
