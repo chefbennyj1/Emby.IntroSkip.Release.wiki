@@ -1,6 +1,6 @@
 There are 5 configuration tabs within the Introskip Plugin -
 
-## Intros
+## 1. Intros
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_intros.PNG)
 
@@ -24,7 +24,7 @@ You can RESET the entire SEASON if required by using the 'Reset Season' button -
 
 <show example page>
 
-## Chapters
+## 2. Chapters
 
 Depending on the client being used and the Emby released being used - chapters can be used to skip to various parts of the Episode - these may be hard set chapter points from the original source media, or they may be auto generated chapters every 5 minutes.
 
@@ -50,13 +50,13 @@ This section will list any episodes where Chapters were unable to be inserted.  
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_chapters_bad.PNG)
 
-## Advanced
+## 3. Advanced
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_advanced.PNG)
 
 *** Advanced Details here ...
 
-## Auto Skip
+## 4. Auto Skip
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_autoskip.PNG)
 
@@ -113,7 +113,7 @@ The Auto Skip features can be turned on and off for each User if required.  Add 
 > ### Known Limitations
 > When the [Fingerprint/Detect tasks](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#chromaprint) are operational, the Auto-Skip functionality is temporarily disabled until they have completed.
 
-## Statistics
+## 5. Statistics
 
 ![](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/wiki_header_stats.PNG)
 
