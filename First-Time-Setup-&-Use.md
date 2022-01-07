@@ -1,5 +1,3 @@
-# First Time Setup & Use
-
 Once the Plugin has been installed, the Introskip Plugin [Settings](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#settings) will be available in _'Emby\Dashboard\Advanced\Plugins'_ and new [Scheduled Tasks](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/Emby-Intro---Credit-Skip#scheduled-tasks---intro-skip) will be created in _'Emby/Dashboard/Advanced/Scheduled Tasks'_
 
 # Scheduled Tasks - **Intro Skip**
