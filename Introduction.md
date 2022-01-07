@@ -77,54 +77,6 @@ This is an optional task that can be enabled in 'Advanced Settings'.  Depending 
 
 Logging details go here - Ie when to use debug, how sections have their own titles and what they mean etc ...
 
-# Frequently Asked Questions (FAQ)
-
-FAQ Q&A's here..
-
-### **My version of FFMPEG is listed as being not compatible ?**
-
-As of 21/12/20021, the current _Windows_ Emby Release does not include the required Chromaprint libraries.  You can copy the ffmpeg binaries from the Emby BETA version to solve this - you'll need to copy **ffmpeg.exe, ffdetect.exe and ffprobe.exe** located in the Emby _system_ folder.  We suggest you make a copy of the existing binaries first - simply rename them to .old files before copying over the new ones.
-
-# Details of functions
-
-## Fingerprinting / Chromaprint
-
-## Intro Detection using Chromaprint
-
-## Credit Detection using Chromaprint
-
-## Credit Detection using Black Frame Detection
-
-## Chapters
-
-### Chapter Report and how to correct Chapters 
-
-## Advanced
-
-### Recommended and maximum settings
-
-### Fast Detection
-
-### New Episodes
-
-### Automatic Detection after FP
-
-### Exclude TV Shows
-
-## Auto Skip
-
-### Auto Skip Title Sequence
-
-### Auto Skip End Credit Sequence
-
-### Do not Auto Skip Episode 1 in each Season
-
-### Auto Skip Messaging
-
-### Auto Skip Language & duration
-
-### Auto Skip Permissions / Users
-
 ******************
 
 # Chef Edits here (temp)...
