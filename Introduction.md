@@ -1,8 +1,6 @@
-# Summary
 
 This Plugin gives you the ability to manually or automatically skip the ‘Intro’ sequences and ‘credit/end’ sequences on TV Episodes.
 
-# Requirements
 The core technologies used to identify the timings are split into two areas :-
 
 ## ChromaPrint
