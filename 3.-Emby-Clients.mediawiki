@@ -7,25 +7,33 @@
 ! scope='row' | Web Browser
 | Yes || Yes || Yes
 |-
-| AndroidTV/FireTV || Yes || Yes || Yes
+! scope='row' | AndroidTV/FireTV
+| Yes || Yes || Yes
 |-
-| Android || Yes || Yes || Yes
+! scope='row' | Android
+| Yes || Yes || Yes
 |-
-| Web Browser || Yes || Yes || Yes
+! scope='row' | Samsung (Tizen)
+| Yes || Yes || Yes
 |-
-| Samsung (Tizen) || Yes || Yes || Yes
+! scope='row' | LG
+| No || No || No
 |-
-| LG || No || No || No
+! scope='row' | Apple TV
+| Yes || Yes || No
 |-
-| Apple TV || Yes || Yes || No
+! scope='row' | Roku TV
+| ? || ? || ?
 |-
-| Roku TV || ? || ? || ?
+! scope='row' | iOS
+| ? || ? || ?
 |-
-| iOS || ? || ? || ?
+! scope='row' | Windows Desktop/App
+| Yes || Yes || Yes
 |-
-| Windows Desktop/App || Yes || Yes || Yes
+! scope='row' | Xbox
+| Yes || Yes || Yes
 |-
-| Xbox || Yes || Yes || Yes
-|-
-| Chromecast || ? || ? || ?
+! scope='row' | Chromecast 
+| ? || ? || ?
 |}
