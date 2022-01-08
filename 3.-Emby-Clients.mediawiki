@@ -4,7 +4,8 @@
 |-
 ! scope='col' | Emby Client !! Intro Auto Skip !! End Title Auto Skip !! Client Message
 |-
-| Web Browser || Yes || Yes || Yes
+! scope='row' | Web Browser
+| Yes || Yes || Yes
 |-
 | AndroidTV/FireTV || Yes || Yes || Yes
 |-
