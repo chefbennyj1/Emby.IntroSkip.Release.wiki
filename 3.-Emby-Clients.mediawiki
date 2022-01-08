@@ -2,11 +2,29 @@
 {| class="wikitable"
 |+ Caption text
 |-
-! Header text !! Header text !! Header text
+! Emby Client !! Intro Auto Skip !! End Title Skip !! Message
 |-
-| Example || Example || Example
+| Web Browser || Yes || Yes || Yes
 |-
-| Example || Example || Example
+| AndroidTV/FireTV || Yes || Yes || Yes
 |-
-| Example || Example || Example
+| Android || Yes || Yes || Yes
+|-
+| Web Browser || Yes || Yes || Yes
+|-
+| Samsung (Tizen) || Yes || Yes || Yes
+|-
+| LG || No || No || No
+|-
+| Apple TV || Yes || Yes || No
+|-
+| Roku TV || ? || ? || ?
+|-
+| iOS || ? || ? || ?
+|-
+| Windows Desktop/App || Yes || Yes || Yes
+|-
+| Xbox || Yes || Yes || Yes
+|-
+| Chromecast || ? || ? || ?
 |}
