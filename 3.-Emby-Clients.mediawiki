@@ -2,7 +2,7 @@
 {| class="wikitable"
 |+ Emby Auto Skip Client Compatibility
 |-
-! Emby Client !! Intro Auto Skip !! End Title Skip !! Message
+! Emby Client !! Intro Auto Skip !! End Title Auto Skip !! Client Message
 |-
 | Web Browser || Yes || Yes || Yes
 |-
