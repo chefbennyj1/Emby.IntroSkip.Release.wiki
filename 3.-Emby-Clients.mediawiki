@@ -1,6 +1,7 @@
 
 {| class="wikitable"
 |+ Emby Auto Skip Client Compatibility
+|+
 |-
 ! scope='col' | Emby Client !! Intro Auto Skip !! End Title Auto Skip !! Client Message
 |-
