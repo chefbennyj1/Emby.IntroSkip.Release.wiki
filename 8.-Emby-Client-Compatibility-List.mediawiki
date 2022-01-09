@@ -17,7 +17,7 @@
 | Yes || Yes || Yes
 |-
 ! scope='row' | LG
-| No || No || No
+| * || * || *
 |-
 ! scope='row' | Apple TV
 | Yes || Yes || No
@@ -37,3 +37,5 @@
 ! scope='row' | Chromecast 
 | ? || ? || ?
 |}
+
+(*) - On the LG TV's - we are getting conflicting results.  On some 2019 LG TV's - this is working normally, on 2018 LG TV's it is not.  We are investigating as it may be related to the WebOS version.
