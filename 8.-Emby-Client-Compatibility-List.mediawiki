@@ -37,7 +37,7 @@
 ! scope='row' | Chromecast 
 | ? || ? || ?
 |-
-! scope='row' | Kodi
+! scope='row' | Kodi / Emby for Kodi
 | Yes || Yes || Yes
 |}
 
