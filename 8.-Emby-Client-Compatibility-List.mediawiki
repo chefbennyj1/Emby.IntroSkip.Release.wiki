@@ -39,6 +39,9 @@
 |-
 ! scope='row' | Kodi / Emby for Kodi
 | Yes || Yes || ?
+|-
+! scope='row' | Kodi / Emby-Next-Gen / Embuary Skin
+| Yes || Yes || Yes
 |}
 
 (1) - On the LG TV's - we are getting conflicting results.  On some 2019 LG TV's - this is working normally, on 2018 LG TV's it is not.  We are investigating as it may be related to the WebOS version.
