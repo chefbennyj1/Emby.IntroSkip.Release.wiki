@@ -9,3 +9,4 @@
 9. [FAQ](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/6.-FAQ)
 7. [Version & Release Notes](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/7.-Version-&-Release-Notes)
 8. [Emby Client Compatibility List](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/8.-Emby-Client-Compatibility-List)
+9. [Removing Introskip](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/9.-Removing-Introskip)
