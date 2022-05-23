@@ -12,6 +12,8 @@ Note the 'Skip Intro' Button ..
 
 ![https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/marker2.PNG](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/marker2.PNG)
 
+.. it disappears at 4:26
+
 If you have Auto-Skip enabled, then you will not see this button as it will skip the entire Intro anyway.
 
 Release : This feature will be available in version 0.0.2.0 onwards.
