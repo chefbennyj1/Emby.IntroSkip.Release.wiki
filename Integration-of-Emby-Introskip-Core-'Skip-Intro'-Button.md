@@ -18,8 +18,6 @@ Note the 'Skip Intro' Button ..
 
 If you have Auto-Skip enabled, then you will not see this button as it will skip the entire Intro anyway.
 
-Release : This feature will be available in version 0.0.2.0 onwards.
-
 **How To Use**
 
 Ensure you tick the 'Add Chapters' option - as this is the process that adds the required markers into the Core Emby database - [Chapters](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/3.-Settings#2-chapters)
