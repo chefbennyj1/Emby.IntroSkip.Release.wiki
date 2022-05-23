@@ -24,7 +24,7 @@ Ensure you tick the 'Add Chapters' option - as this is the process that adds the
 
 New items will automatically get the markers added as part of the process but for EXISTING items there needs to be an IMPORT process detailed below -
 
-1. For each TV Series where you want the manual 'skip intro' button - then you need to manually Refresh (image refresh NOT required) the metadata on that item.  This can be done at library, show or episode level. This REMOVES the previously inserted 'Title Sequence/Credit Sequence' Chapters and resets them back to default.    WARNING - Any Metadata that is NOT locked, will be refreshed the same as if you did this outside of Introskip.   2nd WARNING - This task could take a long time - depending on the size of your library.
+1. For each TV Series where you want the manual 'skip intro' button - then you need to manually Refresh (image refresh NOT required) the metadata on that item.  This can be done at library, show or episode level. This REMOVES the previously inserted 'Title Sequence/Credit Sequence' Chapters (assuming you added them in the first place by using this option..) and resets them back to default.    WARNING - Any Metadata that is NOT locked, will be refreshed the same as if you did this outside of Introskip.   2nd WARNING - This task could take a long time - depending on the size of your library.
 
 2. Once all the required items have been refreshed (reset) then you need to re-run the IntroSkip 'Chapters' task that will re-insert all the previously added Title Sequence and End Sequence Chapters PLUS it will also add all the necessary hidden Introskip Core chapters :)    This should be a very quick task - 5-10 seconds or quicker.
 
