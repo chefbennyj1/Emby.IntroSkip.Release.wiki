@@ -42,12 +42,11 @@ Once 'imported' then any further manual edits in the Introskip Plugin will need 
 
 As this is a Core Feature, we are bound by the updates they have made to the clients - but as of 23/05/2022 it is know to work on -
 
-Android (standard app)
 * ET (Emby Theatre)
 * iOS (beta)
 * Roku (beta)
-* Tizen (1.2.7)
-* Web
+* Samsung Tizen (1.2.7)
+* Browser (Chrome/Edge/Firefox)
 * Xbox (1.1.411)
 * Android (beta)
 * Android TV (beta)
