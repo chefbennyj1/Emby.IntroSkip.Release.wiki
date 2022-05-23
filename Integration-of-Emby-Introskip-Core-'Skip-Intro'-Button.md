@@ -30,6 +30,24 @@ Any MANUALLY edited changes made with the IntroSkip Plugin will be imported as p
 
 Once 'imported' then any further manual edits in the Introskip Plugin will need to be re-imported into the Core database by refreshing the Item or Shows etc.  Currently this is a known limitation.
 
+**Clients**
+
+[Client Update List on Emby Core Forums](https://emby.media/community/index.php?/topic/107673-testing-intro-skipping/&do=findComment&comment=1133913)
+
+As this is a Core Feature, we are bound by the updates they have made to the clients - but as of 23/05/2022 it is know to work on -
+
+Android (standard app)
+* ET (Emby Theatre)
+* iOS (beta)
+* Roku (beta)
+* Tizen (1.2.7)
+* Web
+* Xbox (1.1.411)
+* Android (beta)
+* Android TV (beta)
+
+
+
 
 
 
