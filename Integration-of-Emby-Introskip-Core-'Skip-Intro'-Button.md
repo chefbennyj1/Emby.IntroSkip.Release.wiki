@@ -26,7 +26,7 @@ New items will automatically get the markers added as part of the process but fo
 
 1. For each TV Series where you want the manual 'skip intro' button - then you need to manually Refresh (image refresh NOT required) the metadata on that item.  This can be done at library, show or episode level. This REMOVES the previously inserted 'Title Sequence/Credit Sequence' Chapters (assuming you added them in the first place by using this option..) and resets them back to default.    
 
-**WARNING - Any Metadata that is NOT locked, will be refreshed the same as if you did this outside of Introskip. **
+**WARNING - Any Metadata that is NOT locked, will be refreshed the same as if you did this outside of Introskip.**
  
 **WARNING - This task could take a long time - depending on the size of your library.**
 
