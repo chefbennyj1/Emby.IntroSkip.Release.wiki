@@ -10,7 +10,29 @@ You will now see the 'Skip Intro' button for the entire duration of the Title Se
 
 Note the 'Skip Intro' Button ..
 
-https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/marker2.PNG https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/marker1.PNG
+![https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/marker2.PNG](https://github.com/chefbennyj1/Emby.IntroSkip.Release/blob/main/marker2.PNG)
 
 If you have Auto-Skip enabled, then you will not see this button as it will skip the entire Intro anyway.
+
+Release : This feature will be available in version 0.0.2.0 onwards.
+
+**How To Use**
+
+Ensure you tick the 'Add Chapters' option - as this is the process that adds the required markers into the Core Emby database - [Chapters](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/3.-Settings#2-chapters)
+
+New items will automatically get the markers added as part of the process but for EXISTING items there needs to be an IMPORT process detailed below -
+
+1. For each TV Series where you want the manual 'skip intro' button - then you need to manually Refresh (image refresh NOT required) the metadata on that item.  This can be done at library, show or episode level. This REMOVES the previously inserted 'Title Sequence/Credit Sequence' Chapters and resets them back to default.    WARNING - Any Metadata that is NOT locked, will be refreshed the same as if you did this outside of Introskip.   2nd WARNING - This task could take a long time - depending on the size of your library.
+
+2. Once all the required items have been refreshed (reset) then you need to re-run the IntroSkip 'Chapters' task that will re-insert all the previously added Title Sequence and End Sequence Chapters PLUS it will also add all the necessary hidden Introskip Core chapters :)    This should be a very quick task - 5-10 seconds or quicker.
+
+Any MANUALLY edited changes made with the IntroSkip Plugin will be imported as part of the above process.
+
+Once 'imported' then any further manual edits in the Introskip Plugin will need to be re-imported into the Core database by refreshing the Item or Shows etc.  Currently this is a known limitation.
+
+
+
+
+
+
 
