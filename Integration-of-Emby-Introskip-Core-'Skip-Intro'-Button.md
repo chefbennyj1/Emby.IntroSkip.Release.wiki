@@ -38,6 +38,14 @@ If you don't want the 'Skip Intro' button - then just carry on using the Plugin 
 
 Once 'imported' then any further manual edits in the Introskip Plugin will need to be re-imported into the Core database by refreshing the Item or Shows etc.  Currently this is a known limitation.
 
+**WHY do I need to refresh the Metadata ?**
+
+The core introskip feature is using the chapters mechanism to store the (hidden) introskip markers, we are importing them when we create the 'Title Sequence' and 'Credit Sequence' chapter markers.   If those 'Chapters' already exist - then we will not import the hidden markers - thus needing to refresh the metadata to 'clear' them.   
+
+If they do not exist in the first place, then there is no need to clear/refresh anything but currently you WILL need to run the Chapters task to get the hidden markers imported - this will add the Title Sequence and End Sequence chapters as well.
+
+There are no plans to remove the Sequence Chapters as part of the Import process.
+
 **Clients**
 
 [Client Update List on Emby Core Forums](https://emby.media/community/index.php?/topic/107673-testing-intro-skipping/&do=findComment&comment=1133913)
