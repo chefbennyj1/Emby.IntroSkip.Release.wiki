@@ -1,4 +1,4 @@
-23/05/2022
+Updated - 24/05/2022
 
 The Introskip Plugin has been updated to work with the Emby Core Introskip Client Updates and you now have the option to use the manual 'Skip Intro' button instead of using the Auto-Skip feature.
 
