@@ -34,6 +34,8 @@ New items will automatically get the markers added as part of the process but fo
 
 Any MANUALLY edited changes made with the IntroSkip Plugin will be imported as part of the above process.
 
+If you don't want the 'Skip Intro' button - then just carry on using the Plugin as you did before - Importing is OPTIONAL.
+
 Once 'imported' then any further manual edits in the Introskip Plugin will need to be re-imported into the Core database by refreshing the Item or Shows etc.  Currently this is a known limitation.
 
 **Clients**
