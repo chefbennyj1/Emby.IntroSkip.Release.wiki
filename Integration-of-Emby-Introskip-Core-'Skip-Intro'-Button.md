@@ -4,7 +4,7 @@ The Introskip Plugin has been updated to work with the Emby Core Introskip Clien
 
 **Please note - as this functionality requires the use of Emby Premier in the Core system, this also applies to the functionality on just the 'button' in the Introskip Plugin.**
 
-**!! The Introskip feature in the Core should NOT be enabled at the same time as the Plugin !!**
+**!! The Introskip schedule in the Core Library Options should NOT be enabled at the same time as the Plugin !!**
 
 You will now see the 'Skip Intro' button for the entire duration of the Title Sequence chapter :
 
