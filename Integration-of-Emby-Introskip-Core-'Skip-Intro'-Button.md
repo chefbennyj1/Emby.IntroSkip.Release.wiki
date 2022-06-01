@@ -22,7 +22,9 @@ If you have Auto-Skip enabled, then you will not see this button as it will skip
 
 ## Credit Markers
 
-For Credits - you will see the 'Next Up' appear on the detection point from the Plugin.  ie if the credits started at 3 mins from the end, then you can manually skip to the next episode without having to wait for the standard 30 second 'Next Up' :)
+For Credits - you will see the 'Next Up' on screen display (OSD) appear on the detection point from the Plugin.  ie if the credits started at 3 mins from the end, then you can manually skip to the next episode without having to wait for the standard 30 second 'Next Up' :)
+
+As with Intro's - If you have Auto-Skip enabled (for credits), then you will not see the OSD anyway as it will skip to the next Episode anyway.
 
 ## How To Use
 
