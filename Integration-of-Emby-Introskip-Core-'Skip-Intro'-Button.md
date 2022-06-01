@@ -6,7 +6,7 @@ The Introskip Plugin has been updated to work with the Emby Core Introskip Clien
 
 **!! The Introskip schedule in the Core Library Options should NOT be enabled at the same time as the Plugin !!**
 
-## Intro
+## Intro Markers
 
 You will now see the 'Skip Intro' button for the entire duration of the Title Sequence chapter :
 
@@ -20,7 +20,7 @@ Note the 'Skip Intro' Button ..
 
 If you have Auto-Skip enabled, then you will not see this button as it will skip the entire Intro anyway.
 
-## Credits
+## Credit Markers
 
 For Credits - you will see the 'Next Up' appear on the detection point from the Plugin.  ie if the credits started at 3 mins from the end, then you can manually skip to the next episode without having to wait for the standard 30 second 'Next Up' :)
 
