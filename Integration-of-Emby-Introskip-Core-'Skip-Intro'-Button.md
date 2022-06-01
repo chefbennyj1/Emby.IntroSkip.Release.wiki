@@ -24,7 +24,7 @@ If you have Auto-Skip enabled, then you will not see this button as it will skip
 
 For Credits - you will see the 'Next Up' appear on the detection point from the Plugin.  ie if the credits started at 3 mins from the end, then you can manually skip to the next episode without having to wait for the standard 30 second 'Next Up' :)
 
-**How To Use**
+## How To Use
 
 Ensure you tick the 'Add Chapters' option - as this is the process that adds the required markers into the Core Emby database - [Chapters](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/3.-Settings#2-chapters)
 
