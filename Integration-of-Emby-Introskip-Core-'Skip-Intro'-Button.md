@@ -1,10 +1,12 @@
-Updated - 24/05/2022
+Updated - 01/06/2022 - Added Credit Markers 
 
-The Introskip Plugin has been updated to work with the Emby Core Introskip Client Updates and you now have the option to use the manual 'Skip Intro' button instead of using the Auto-Skip feature.
+The Introskip Plugin has been updated to work with the Emby Core Introskip Client Updates and you now have the option to use the manual 'Skip Intro' button instead of using the Auto-Skip feature and on the Android TV Beta client, the Credit Marker is also used to trigger the 'Next Up' on screen display.
 
 **Please note - as this functionality requires the use of Emby Premier in the Core system, this also applies to the functionality on just the 'button' in the Introskip Plugin.**
 
 **!! The Introskip schedule in the Core Library Options should NOT be enabled at the same time as the Plugin !!**
+
+## Intro
 
 You will now see the 'Skip Intro' button for the entire duration of the Title Sequence chapter :
 
@@ -17,6 +19,10 @@ Note the 'Skip Intro' Button ..
 .. it disappears at 4:26
 
 If you have Auto-Skip enabled, then you will not see this button as it will skip the entire Intro anyway.
+
+## Credits
+
+For Credits - you will see the 'Next Up' appear on the detection point from the Plugin.  ie if the credits started at 3 mins from the end, then you can manually skip to the next episode without having to wait for the standard 30 second 'Next Up' :)
 
 **How To Use**
 
@@ -59,9 +65,7 @@ As this is a Core Feature, we are bound by the updates they have made to the cli
 * Browser (Chrome/Edge/Firefox)
 * Xbox (1.1.411)
 * Android (beta)
-* Android TV (beta)
-
-
+* Android TV (beta) - the only client to currently include the Credit Marker skip as well.
 
 
 
