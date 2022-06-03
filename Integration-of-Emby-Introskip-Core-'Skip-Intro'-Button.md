@@ -30,6 +30,8 @@ As with Intro's - If you have Auto-Skip enabled (for credits), then you will not
 
 Ensure you tick the 'Add Chapters' option - as this is the process that adds the required markers into the Core Emby database - [Chapters](https://github.com/chefbennyj1/Emby.IntroSkip.Release/wiki/3.-Settings#2-chapters)
 
+If you have not enabled the 'Enabled Auto Image Extration' in the Chapter options - then you'll need to run this yourself (or let Emby do it if scheduled) otherwise the images will not show. 
+
 **New items will automatically get the markers added as part of the process** but for EXISTING items there needs to be an IMPORT process detailed below -
 
 1. For each TV Series where you want the manual 'skip intro' button - then you need to manually Refresh (image refresh NOT required) the metadata on that item.  This can be done at library, show or episode level. This REMOVES the previously inserted 'Title Sequence/Credit Sequence' Chapters (assuming you added them in the first place by using this option..) and resets them back to default.    
