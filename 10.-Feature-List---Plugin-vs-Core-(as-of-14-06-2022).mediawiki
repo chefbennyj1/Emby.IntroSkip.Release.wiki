@@ -7,4 +7,6 @@
 |-
 | Intro Detection (under 10 minutes) || Yes || Yes
 |-
+|}
+
 
