@@ -1,0 +1,10 @@
+
+
+{| class=wikitable" stype="margin:auto"
+|+Intro Skip Features
+|-
+! Feature !! Plugin !! Core !! Notes
+|-
+| Intro Detection (under 10 minutes) || Yes || Yes
+|-
+
