@@ -16,18 +16,18 @@ As of 14-06-2022 this is a list of the Plugin vs Core Introskip functionality.
 | Intro Manual 'Skip Intro' Button | Option - Run Chapter Task | Yes ||
 | Intro Auto Skip | Option | Option ||
 | Intro Auto Skip Message Removal | Option |||
-| Intro Auto Skip Language/Locale || Yes | Yes ||
-| Auto Skip User Permissions || Yes | Yes ||
-| End Credits Detection || Yes |||
-| End Credit Manual Edits with Visual Thumbnails || Yes | | |
-| End Credit View Season Level Info || Yes | ||
-| End Credit Clear All Show Level Markers || Yes | || 
+| Intro Auto Skip Language/Locale | Yes | Yes ||
+| Auto Skip User Permissions | Yes | Yes ||
+| End Credits Detection | Yes |||
+| End Credit Manual Edits with Visual Thumbnails | Yes | | |
+| End Credit View Season Level Info | Yes | ||
+| End Credit Clear All Show Level Markers | Yes | || 
 | End Credit Insert 'End Credit' Chapter marker | Option | ||
-| End Credit 'Next Up' Accurate OSD | | Yes | | Enabled by the Core|
+| End Credit 'Next Up' Accurate OSD | Yes | | Enabled by the Core|
 | End Credit Auto Skip to Next Episode | Option |||
 | Statistics | Option || Used to Identify incomplete detection rates (unfinished) |
-| Detect Debug Logging || Yes |||
-| Proprietary SQL Database || Yes |||
+| Detect Debug Logging | Yes |||
+| Proprietary SQL Database | Yes |||
 | Marker Database |Core| Core | Chapter Table in Emby Core dB |
 | Performance Options | Yes || Chromaprint & Detection Parallel options |
 | Efficient Detection Algorithm || Yes | vs Plugin Brute Force Method ;) |
