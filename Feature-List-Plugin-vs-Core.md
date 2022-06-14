@@ -7,7 +7,7 @@ As of 14-06-2022 this is a list of the Plugin vs Core Introskip functionality.
 | Exclude @ Show Level || Yes |||
 | Intro Detection (under 10 minutes) || Yes | Yes ||
 | Intro Detection (over 10-20 minutes) || Yes |||
-| Intro Manual Edits with Visual Thumbnails || Yes | | Confirmed - Date TBC |
+| Intro Manual Edits with Visual Thumbnails || Yes | TBC | Confirmed |
 | Intro View Season Level Info || Yes | ||
 | Intro Clear All Show Level Intro Markers || Yes | || 
 | Intro & End Credit Reset Show Season Data || Yes | ||
