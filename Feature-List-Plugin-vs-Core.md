@@ -12,7 +12,7 @@ As of 14-06-2022 this is a list of the Plugin vs Core Introskip functionality.
 | Intro Clear All Show Level Intro Markers || Yes | || 
 | Intro & End Credit Reset Show Season Data || Yes | ||
 | Intro Insert modified 'Intro' Chapter marker | Yes | Yes | ||
-| Intro Insert Start & End Chapter markers ||| Yes ||
+| Intro Insert Start & End Chapter markers |Yes|Yes| Yes ||
 | Intro Manual 'Skip Intro' Button | Yes | Run Chapter Task | Yes ||
 | Intro Auto Skip | Yes | Yes | Yes ||
 | Intro Auto Skip Message Removal | Yes | Yes |||
