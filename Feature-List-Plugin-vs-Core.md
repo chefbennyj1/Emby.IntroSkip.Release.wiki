@@ -31,7 +31,7 @@ As of 14-06-2022 this is a list of the Plugin vs Core Introskip functionality.
 | Marker Database || Emby | Emby | Chapter Table in Emby Core dB |
 | Performance Options || Yes || Chromaprint & Detection Parallel options |
 | Efficient Detection Algorithm ||| Yes | vs Plugin Brute Force Method ;) |
-| Efficient use of CPU ||| Yes | Plugin will use high CPU |
+| Efficient use of CPU ||| Yes | vs Plugin will use high CPU |
 
 
 
