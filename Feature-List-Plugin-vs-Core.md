@@ -28,7 +28,7 @@ As of 14-06-2022 this is a list of the Plugin vs Core Introskip functionality.
 | Statistics | Option || Used to Identify incomplete detection rates (unfinished) |
 | Detect Debug Logging || Yes |||
 | Proprietary SQL Database || Yes |||
-| Marker Database || Emby | Emby | Chapter Table in Emby Core dB |
+| Marker Database |Emby| Emby | Chapter Table in Emby Core dB |
 | Performance Options || Yes || Chromaprint & Detection Parallel options |
 | Efficient Detection Algorithm ||| Yes | vs Plugin Brute Force Method ;) |
 | Efficient use of CPU ||| Yes | vs Plugin will use high CPU |
