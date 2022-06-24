@@ -9,7 +9,7 @@ As of 14-06-2022 this is a list of the Plugin vs Core Introskip functionality.
 | Intro Detection (under 10 minutes) | Yes | Yes ||
 | Intro Detection (between 10-20 minutes) | Yes |Option|Edit options.xml in Beta 4.8.0.1|
 | Intro Manual Edits with Visual Thumbnails | Yes | TBC | Confirmed |
-| Intro Play First Episode of Each Season | Option | Yes ||
+| Intro Play First Episode of Each Season | Option | Yes |Plugin has the option to turn this on/off|
 | Intro View Season Level Info | Yes | ||
 | Intro Clear All Show Level Intro Markers | Yes | || 
 | Intro & End Credit Reset Show Season Data | Yes | ||
