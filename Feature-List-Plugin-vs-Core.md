@@ -5,7 +5,7 @@ As of 14-06-2022 this is a list of the Plugin vs Core Introskip functionality.
 | --- | --- | --- | --- |
 | Enable @ Library Level ||Yes||
 | Exclude @ Show Level | Yes |||
-| Requires Emby Premier | No | Yes | Manual Button Requires premier on both Plugin & Core |
+| **Requires Emby Premier** | No | Yes | Manual Button Requires premier on both Plugin & Core |
 | Intro Detection (under 10 minutes) | Yes | Yes ||
 | Intro Detection (between 10-20 minutes) | Yes |Option|Edit options.xml in Beta 4.8.0.1|
 | Intro Manual Edits with Visual Thumbnails | Yes | TBC | Confirmed |
