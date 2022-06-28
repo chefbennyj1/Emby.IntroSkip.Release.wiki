@@ -22,6 +22,8 @@ If you have Auto-Skip enabled, then you will not see this button as it will skip
 
 ## Credit Markers
 
+Note - As of 28/06/2022 - OSD Function Only Available in the Android TV Client (Shield/FireTV) v2.0.75+
+
 For Credits - you will see the 'Next Up' on screen display (OSD) appear on the detection point from the Plugin.  ie if the credits started at 3 mins from the end, then you can manually skip to the next episode without having to wait for the standard 30 second 'Next Up' OSD to appear :)
 
 As with Intro's - If you have Auto-Skip enabled (for credits), then you will not see the OSD anyway as it will skip to the next Episode anyway.
