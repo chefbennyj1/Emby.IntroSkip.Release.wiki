@@ -23,7 +23,7 @@
 | Yes || Yes || No
 |-
 ! scope='row' | Roku TV
-| ? || ? || ?
+| Yes || Yes || Yes
 |-
 ! scope='row' | iOS
 | Yes || Yes || Yes
